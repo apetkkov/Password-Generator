@@ -1,0 +1,57 @@
+body {
+    font-family: 'Karla';
+    margin-top: 50px;
+    background-color:#1F2937;
+    text-align: left;
+    margin-left: 50px;
+    
+}
+
+h1{
+    color: white;
+    font-weight: 800;
+}
+span{
+    color: #10B981;
+}
+
+p{
+    color:#D5D4D8;
+}
+
+button{
+    margin-top: 30px;
+    background-color:#10B981;
+    color:white;
+    padding: 9px 17px 9px 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+hr{
+    display: block;
+    margin: 35px 0 0 0;
+    width:450px;
+    border: 2px solid #2F3E53;
+    text-align:start;
+}
+
+.generated-pswd{
+    display: flex;
+    width:450px;
+}
+
+#pswd-el1, #pswd-el2{
+     margin: 35px 12px 0 0px;
+     background-color:#273549;
+     width:210px;
+     height: 30px;
+     border: none;
+     border-radius: 5px;
+     color: #55F991;
+     text-align: center; 
+     padding: 8px 10px 0px 10px;
+}
+#pswd-el2{
+    margin:35px 12px 0 12px;
+}
